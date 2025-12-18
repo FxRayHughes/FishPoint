@@ -1,15 +1,11 @@
 pluginManagement {
     repositories {
+        gradlePluginPortal()
         maven {
             // RetroFuturaGradle
             name 'GTNH Maven'
             url 'https://nexus.gtnewhorizons.com/repository/public/'
-            mavenContent {
-                includeGroup 'com.gtnewhorizons'
-                includeGroup 'com.gtnewhorizons.retrofuturagradle'
-            }
         }
-        gradlePluginPortal()
         mavenCentral()
         mavenLocal()
     }
